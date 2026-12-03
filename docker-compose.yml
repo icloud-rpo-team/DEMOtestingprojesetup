@@ -1,0 +1,14 @@
+services:
+  root-shell:
+    build: ./root-shell
+    ports: ["4200:80"]
+    depends_on: [pls-app, sma-app, oms-app]
+  pls-app:
+    build: ./pls-app
+    ports: ["4201:80"]
+  sma-app:
+    build: ./sma-app
+    ports: ["4202:80"]
+  oms-app:
+    build: ./oms-app
+    ports: ["4203:80"]
