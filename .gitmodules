@@ -1,0 +1,9 @@
+[submodule "pls-app"]
+	path = pls-app
+	url = https://github.com/icloud-rpo-team/rpo-pls.git
+[submodule "sma-app"]
+	path = sma-app
+	url = https://github.com/icloud-rpo-team/rpo-sma.git
+[submodule "oms-app"]
+	path = oms-app
+	url = https://github.com/icloud-rpo-team/-rpo-oms.git
